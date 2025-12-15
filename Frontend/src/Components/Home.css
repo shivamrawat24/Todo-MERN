@@ -1,0 +1,40 @@
+.heading{
+    width: 100%;
+    height: 95vh ;
+    background: linear-gradient(black 5% ,rgb(220, 35, 35) 45%,blue 40%, whitesmoke);
+    border-radius: 14px;
+    background-position: sticky;
+    padding: 18px 14px;
+}
+.foruser{
+    color: white;
+    line-height: .8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+}
+.foruser h1{
+    font-size: 52px;
+    padding-left: 350px;
+    font-style: italic;
+
+}
+.foruser h2{
+    font-size: 38px;
+    padding-left: 400px;
+    font-style: italic;
+    text-decoration: underline;
+    text-decoration-color: black;
+}
+.foruser span{
+    line-height: 22px;
+    font-size: 21px;
+    margin-left: 350px;
+}
+.foruser h4{
+    margin-left: 350px;
+    font-size: 28px;
+    color: rgb(40, 40, 46);
+    text-decoration: double underline;
+}

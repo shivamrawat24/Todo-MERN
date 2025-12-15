@@ -1,0 +1,88 @@
+.behind{
+    display: flex;
+    margin: 50px 10px;
+    height: auto;
+   /* background-color: cyan; */
+
+}
+.behind hr{
+    height: 400px;
+    margin-top: 60px;
+}
+.user-work{
+    width:90%;
+    /* height: auto; */
+    /* display: flex; */
+    flex-direction: column;
+    margin-top: 50px;
+    margin-left: 100px;
+    align-items: center;
+    justify-content: center;
+}
+.user-work input{
+    height: 56px;
+    width: 650px;
+    font-size: 21px;
+    padding-left: 15px;
+    border: 0px ;
+    border-radius: 14px;
+    outline:none;
+}
+.user-work button{
+    height: 66px;
+    width: 200px;
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 14px;
+    border-radius: 12px;
+    border: 1px solid rgb(20, 20, 81);
+    /* outline: none; */
+}
+.user-work button:hover{
+    background-color: rgb(198, 198, 236);
+}
+
+.user-details{
+    width: 100%;
+    height: auto;
+    margin-top: 40px;
+    padding: 20px;
+}
+.user-details h2{
+    color: black;
+    text-decoration: double dotted;
+}
+
+.user-details ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 12px;
+}
+.user-details p{
+    font-size: 20px;
+    color: white;
+}
+.user-details li{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 22px;
+    padding: 8px 0;
+}
+.user-details li .inputt{
+    height: 20px;
+    width: 22px;
+}
+.user-details li.done span{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+.user-details button.remove{
+    margin-left: auto;
+    background: transparent;
+    border: 1px solid #c33;
+    color: #c33;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
