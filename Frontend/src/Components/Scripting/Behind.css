@@ -2,7 +2,9 @@
     display: flex;
     margin: 50px 10px;
     height: auto;
-   /* background-color: cyan; */
+   background-color: rgb(136, 92, 181);
+   border-radius: 21px;
+
 
 }
 .behind hr{
@@ -49,9 +51,11 @@
     padding: 20px;
 }
 .user-details h2{
-    color: black;
+    color: white;
     text-decoration: double dotted;
+    margin-left: 400px;
 }
+
 
 .user-details ul{
     list-style: none;
@@ -59,8 +63,9 @@
     margin-top: 12px;
 }
 .user-details p{
-    font-size: 20px;
+    font-size: 30px;
     color: white;
+    padding-left: 30px;
 }
 .user-details li{
     display: flex;
@@ -80,8 +85,8 @@
 .user-details button.remove{
     margin-left: auto;
     background: transparent;
-    border: 1px solid #c33;
-    color: #c33;
+    border: 2px solid black;
+    color: black;
     padding: 6px 10px;
     border-radius: 6px;
     cursor: pointer;
